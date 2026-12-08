@@ -23,12 +23,14 @@ In the reported run:
 - Specificity was 100%, balanced accuracy was 50%, and Cohen's Kappa was 0.
 - The ROC-AUC was 0.533, only marginally above chance-level discrimination.
 The headline accuracy is misleading because the dataset is imbalanced: approximately 6% of claims are fraudulent. The model's failure to identify any fraudulent claims shows why accuracy should not be interpreted alone in rare-event classification.
+
 Visualisations
 LDA score distribution
-
+![LDA Score Distribution](lda_score_distribution.png)
 The score distributions for genuine and fraudulent claims overlap substantially, indicating weak separation between the two classes.
-ROC curve
 
+ROC curve
+![LDA ROC Curve](lda_roc_curve.png)
 The reported AUC of 0.533 indicates that the model's ability to rank fraudulent claims above genuine claims is only slightly better than chance.
 
 Limitations and possible improvements
